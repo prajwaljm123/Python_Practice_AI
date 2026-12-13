@@ -25,7 +25,8 @@ def chat(user_prompt: str):
         )
 
         reply = response.text
-
+        if reply is None:
+            reply = "No response generated."
     except Exception as e:
         conversation.pop()
         return f"Something went wrong: {e}"
@@ -37,7 +38,7 @@ def chat(user_prompt: str):
             parts=[types.Part.from_text(text=reply)]
         )
     )
-
+    
     return reply
 
 
