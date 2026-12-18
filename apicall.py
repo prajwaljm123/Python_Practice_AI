@@ -7,5 +7,12 @@ response=requests.get(url)
 #print(response.json())
 
 data=response.json()
-print(data[0]['rate'])
-print(data[1]['rate'])
+INR=data[0]['rate']
+USD=data[1]['rate']
+
+rupees=float(input())
+EUR=rupees/INR
+
+doller=EUR*USD
+
+print(f"{rupees} Rupees is equal to {doller:.2f} $")
