@@ -1,0 +1,3 @@
+A Pydantic ReviewAnalysis schema for sentiment, 1–5 rating, pros, cons, and recommended action.
+A single-review form prefilled with the example review.
+A sample dashboard that analyzes three reviews and shows sentiment/rating summaries.
