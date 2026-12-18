@@ -20,8 +20,8 @@ try:
         contents=prompt
     )
     summary=response.text
+    print(summary) 
 except Exception as e:
     print(f"something went wrong {e}")
 
 
-print(summary) 
